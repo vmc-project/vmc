@@ -73,11 +73,11 @@ template <typename T>
 void TMCRNTupleWriter::Register(const char *brname, T *&obj)
 {
    if (fReaderMode) {
-      std::cout << "reader mode with " << fReader << std::endl;
+      // std::cout << "reader mode with " << fReader << std::endl;
       using TObj = typename std::remove_pointer<T>::type;
       obj = fReader->GetModel().GetDefaultEntry().GetPtr<TObj>(brname).get();
    } else {
-      std::cout << "writer mode with " << fModel << std::endl;
+      // std::cout << "writer mode with " << fModel << std::endl;
       if (fModel) {
          fModel->MakeField<T>(brname);
       }

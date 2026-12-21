@@ -17,7 +17,6 @@
  * For the list of contributors see $ROOTSYS/README/CREDITS.             *
  *************************************************************************/
 
-#include "Riostream.h"
 #include "TVirtualMC.h"
 #include "TVirtualMCStack.h"
 #include "TDatabasePDG.h"
@@ -25,6 +24,8 @@
 #include "TArrayI.h"
 
 #include "TMCVerbose.h"
+
+#include <iostream>
 
 /** \class TMCVerbose
     \ingroup vmc

@@ -18,7 +18,11 @@
 ///
 /// \author I. Hrivnacova; IJCLab Orsay
 
+#if __has_include(<ROOT/RVersion.hxx>)
+#include <ROOT/RVersion.hxx>
+#else
 #include <RVersion.h>
+#endif
 
 #if (ROOT_VERSION_CODE >= ROOT_VERSION(6, 38, 0))
 

@@ -20,7 +20,8 @@
 #include "TVirtualMC.h"
 #include "TError.h"
 #include "TMCVersion.h"
-#include "Riostream.h"
+
+#include <iostream>
 
 namespace {
 //_____________________________________________________________________________

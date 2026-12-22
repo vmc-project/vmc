@@ -8,6 +8,22 @@ See https://github.com/vmc-project/vmc for full licensing information.
 
 Tags (history):
 ===============
+  22/12/2026
+  v2-3:
+  - Fixed ROOT IO output filenames in multi-threaded mode (PR #27)
+  - Added RNTuple output, including parallel writing for multi-threaded
+    applications, in TMCRootManager (PR #28)
+  - Refactored TMCRootManager with a common TMCVNtupleWriter interface and
+    separate TTree, RNTuple and parallel RNTuple writer classes (PR #29)
+  - Added RNTuple reading capabilities (PR #30)
+  - Replaced deprecated ROOT headers for ROOT 6.42 compatibility (#32)
+
+  RNTuple functionality requires ROOT >= 6.38/00.
+  Applications using TMCRootManager must be rebuilt because its class
+  layout has changed.
+
+  Tested with ROOT 6.42/02
+
   22/04/2026
   v2-2:
   - kPRadDecay process added in TMCProcess.h (PR #26)

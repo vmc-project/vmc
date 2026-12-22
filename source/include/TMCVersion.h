@@ -14,7 +14,7 @@
 ///
 /// \author I. Hrivnacova; IJCLab, Orsay
 
-#define VMC_RELEASE "2.2"
-#define VMC_RELEASE_DATE "22 April 2026"
+#define VMC_RELEASE "2.3"
+#define VMC_RELEASE_DATE "22 December 2026"
 
 #endif // TMC_VERSION_H
